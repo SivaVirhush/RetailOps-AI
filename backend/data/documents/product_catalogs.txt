@@ -1,0 +1,6 @@
+Product Catalogs
+Rice is a staple product with dependable weekly demand and strong bulk purchase behavior.
+Coffee Powder is a premium grocery item. Recent customer notes mention price sensitivity after a shelf price increase.
+Tea Powder remains steady, especially in morning basket combinations with biscuits and sugar.
+Cooking Oil has supplier lead-time volatility and should be monitored closely during festival seasons.
+Noodles and Soft Drink are high-velocity impulse categories that respond strongly to promotions.

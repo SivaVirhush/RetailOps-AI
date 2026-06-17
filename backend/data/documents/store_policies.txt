@@ -1,0 +1,5 @@
+Store Policies
+Low stock is defined as stock less than or equal to threshold.
+Restocking priority should consider threshold gap, units sold, supplier lead time, and customer complaint volume.
+Customer dissatisfaction must trigger review when complaints mention availability, quality, pricing, or discoverability.
+Managers may prepare email notifications to category owners for urgent stock or complaint issues.

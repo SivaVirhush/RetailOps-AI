@@ -1,0 +1,5 @@
+Supplier Agreements
+Rice supplier lead time is three business days for standard replenishment.
+Coffee Powder supplier allows one promotional discount cycle per quarter with seven days notice.
+Cooking Oil supplier requires five business days for bulk replenishment.
+Shampoo and Toothpaste suppliers support monthly combo promotions.

@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "installCommand": "cd frontend && npm ci",
+  "buildCommand": "cd frontend && npm run build",
+  "outputDirectory": "frontend/dist",
+  "env": {
+    "OPENAI_API_KEY": "@openai_api_key",
+    "OPENAI_MODEL": "gpt-4o-mini",
+    "EMAIL_USER": "@email_user",
+    "EMAIL_APP_PASSWORD": "@email_app_password",
+    "BACKEND_HOST": "0.0.0.0",
+    "BACKEND_PORT": "3000",
+    "FRONTEND_ORIGINS": "https://*.vercel.app,https://*.vercel.dev"
+  },
+  "public": false,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
